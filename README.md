@@ -45,6 +45,15 @@ each brew package and global mise tool was last used, based on shell history,
 binary access times, and Spotlight app metadata. Optional arguments `brew` or
 `mise` limit the report to one section.
 
+## Disk cleanup
+
+`bh-disk-cleanup` clears caches that rebuild on demand (npm, uv, go, mise,
+Homebrew, Playwright and Puppeteer browsers, node-gyp, Yarn, pytest temp dirs)
+and runs `mise prune` to drop tool versions no config selects. Chrome, Spotify,
+and Box caches are cleared only while the app is closed; otherwise they are
+skipped with a note. `--dry-run` lists what would run and the size of each
+directory without removing anything.
+
 ## Git hooks
 
 `setup.zsh` installs a global pre-commit hook via `core.hooksPath` that scans
