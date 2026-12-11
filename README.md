@@ -29,8 +29,8 @@ the end means everything converged.
 
 Custom functions in `configs/dotfiles/config/fish/functions/` are prefixed
 `bh-`, so typing `bh` and pressing Tab lists all of them. Two kinds keep
-their required names instead: wrappers that shadow a command (`claude`) and
-fish hooks (`fish_user_key_bindings`).
+other names instead: Claude Code launchers (`claude-bedrock`, `claude-work`)
+and fish hooks (`fish_user_key_bindings`).
 
 ## Claude Code work account
 
