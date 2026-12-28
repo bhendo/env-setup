@@ -339,7 +339,8 @@ bind y run "/opt/homebrew/bin/tmux show-buffer | pbcopy"
 set -s set-clipboard on
 
 # Clear Claude Code @waiting indicator when the user switches to a flagged window.
-set-hook -g after-select-window 'set-window-option -u @waiting'
+# session-window-changed also covers mouse clicks on a tab; after-select-window does not.
+set-hook -g session-window-changed 'set-window-option -u @waiting'
 
 # Claude Code TUI support (https://code.claude.com/docs/en/terminal-config).
 # allow-passthrough lets notifications/progress reach the outer terminal;

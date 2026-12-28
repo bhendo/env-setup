@@ -81,6 +81,16 @@
           }
         ]
       }
+    ],
+    "SessionEnd": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "~/.claude/notify-attention.sh reset"
+          }
+        ]
+      }
     ]
   },
   "statusLine": {
